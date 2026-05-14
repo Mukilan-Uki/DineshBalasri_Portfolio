@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import profilePic from "../images/DineshProfile.png";
 
 const milestones = [
   {
@@ -312,11 +313,11 @@ export default function Impact() {
                 </p>
               )}
             </div>
-            <div className="w-full md:flex-1 md:max-w-sm aspect-[3/2] md:aspect-[3/4] overflow-hidden grayscale opacity-40">
+            <div className="w-full md:flex-1 md:max-w-l aspect-[3/3] md:aspect-[4/4] overflow-hidden grayscale opacity-40">
               <img
                 alt="Research collaboration"
                 className="w-full h-full object-cover"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTBxIMwB43oDKvmTb_jfnDmzjLqLHoVcWJX3_z9RHTGDu8sfLiLHb3g-hOIynmuMUrx-SUhLi6-ehnNVloCfMfpvee00sQThpHzJtU125qE9TKdGraceXGRyBkP5czb281BLvX41t12nwoWwNlKf02-vQeA_frqz9F3cw2VL2JBscXSYsdLCHVCeH23mJrauYssjWBbc-xAYET7hCbj1HZWCEI6lBGDD1LN9uSwhjJlGA3DOmPYxKoyQkmNJ6xrNjPp7m6GCu01YE"
+                src={profilePic}
               />
             </div>
           </div>

@@ -26,7 +26,7 @@ module.exports = {
         "on-tertiary-container": "#6b8088",
         "inverse-on-surface": "#2f3130",
         "inverse-surface": "#e3e2e0",
-        "on-surface-variant": "#c4c7c4",
+        "on-surface-variant": "#a6a7a6",
         "surface-container-highest": "#343534",
         "inverse-primary": "#5b5f5c",
         "on-primary": "#2d312f",

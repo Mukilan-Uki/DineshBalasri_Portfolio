@@ -1,6 +1,7 @@
 import { useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import FilmCard from "../components/FilmCard";
+import profilePic from "../images/DineshProfile.png";
 
 const films = [
   {
@@ -100,26 +101,18 @@ export default function Films() {
               </span>
             </h1>
             <p className="font-body-lg text-[15px] md:text-body-lg text-on-surface-variant max-w-2xl mb-4 md:mb-6 leading-relaxed">
-              Bridging science and storytelling, I create films and digital
-              content that spotlight environmental challenges and social issues.
-              My work blends rigorous research with compelling narratives,
-              making complex topics accessible and inspiring action.
+              I create films and digital content that explore environmental and social issues, blending scientific research with storytelling to make complex topics accessible and impactful. 
             </p>
             <p className="font-body-lg text-[15px] md:text-body-lg text-on-surface-variant max-w-2xl leading-relaxed hidden md:block">
-              With a background in Biological Sciences and hands-on experience
-              in environmental research, I&apos;ve collaborated on projects that
-              explore climate resilience, conservation, and community
-              empowerment. From award-winning films like Sagavaram to impactful
-              documentaries on marine ecosystems, I use visual media to amplify
-              important environmental stories.
+              With a background in Biological Sciences and environmental research, I focus on climate resilience, conservation, and community empowerment through visual storytelling.
             </p>
           </div>
           <div className="col-span-12 md:col-span-4 flex flex-col md:items-end pb-2 space-y-4 md:space-y-6 mt-6 md:mt-0">
-            <div className="w-full max-w-[240px] md:max-w-[320px] overflow-hidden rounded-2xl md:rounded-3xl border border-secondary/20">
+            <div className="w-full max-w-[460px] md:max-w-[560px] overflow-hidden rounded-[32px] border border-secondary/20 shadow-[0_30px_80px_rgba(0,0,0,0.12)]">
               <img
-                src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80"
+                src={profilePic}
                 alt="Portrait of Dinesh Balasri"
-                className="w-full h-full object-cover"
+                className="w-full h-full aspect-[3/4] object-cover"
               />
             </div>
             <div className="flex items-center flex-wrap gap-2 md:gap-0 md:space-x-4 border-l border-secondary/20 pl-4 md:pl-8">
@@ -155,7 +148,9 @@ export default function Films() {
               className="w-9 h-9 md:w-12 md:h-12 rounded-full border border-secondary/20 flex items-center justify-center text-on-surface hover:border-secondary transition-colors"
               aria-label="Scroll series left"
             >
-              <span className="material-symbols-outlined text-[18px] md:text-[24px]">chevron_left</span>
+              <span className="material-symbols-outlined text-[18px] md:text-[24px]">
+                chevron_left
+              </span>
             </button>
             <button
               type="button"
@@ -163,7 +158,9 @@ export default function Films() {
               className="w-9 h-9 md:w-12 md:h-12 rounded-full border border-secondary/20 flex items-center justify-center text-on-surface hover:border-secondary transition-colors"
               aria-label="Scroll series right"
             >
-              <span className="material-symbols-outlined text-[18px] md:text-[24px]">chevron_right</span>
+              <span className="material-symbols-outlined text-[18px] md:text-[24px]">
+                chevron_right
+              </span>
             </button>
           </div>
         </div>
@@ -239,7 +236,10 @@ export default function Films() {
                   { count: "12", label: "BAFTA NOM." },
                   { count: "08", label: "SUNDANCE" },
                 ].map((item, i, arr) => (
-                  <div key={i} className="flex items-center space-x-4 md:space-x-6">
+                  <div
+                    key={i}
+                    className="flex items-center space-x-4 md:space-x-6"
+                  >
                     <div className="text-center">
                       <div className="text-[18px] md:text-title-sm font-bold">
                         {item.count}
