@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #0d110f;
+  position: relative;
+  overflow-x: hidden;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.03;
+  background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDBb9J8uZ_fQHXosTwFkQgCPV2mV91zrMxZ-Nr2tAJUvceWstXf5SJZy7f0-QVzGwhRenIwkmvNLRA7axL4YE7O3UY7zN1RAYKx3fJciqwIaPq2xvWOX5pf-l153k4qDBGTPXWbOMldkZoxur_1FDL3r9SHFgd5FaOEm2dA9dW_23JnLNJ6auzU57O1VE30UAkbhodKeaik4hqwodwBNIefNA2DwQxwuDj31gT27HbaaH9JptATdme0MgR7zrXgycQogO1x7CXSabA);
+  z-index: 100;
+}
+
+.film-grain {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.03;
+  background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCetiug9AvpbHbejStTZS2KFM5_icHfIiP8jEoBaXQLevEsgDy4OrfWlQmsx-bpRqiaU5BCZk0ZwxgLsLwtg83d1mvPitMDAj12fLWjEMV-MTXgtvH_rbDM3pVS89_Z_CvFCTopeWDvIMwWGf8t77nY8-U5sirJwVanhu8v6ji5Z6K-8s2nntGAqiT5QJlV4uQkipAFFGs6bB8HqYrAzlLNS1pU31edga963Wu1He-MC7qCvpj7us_bNQJdY2xMMLt1AuF7mLdwCFQ);
+}
+
+.cinematic-gradient {
+  background: linear-gradient(
+    0deg,
+    rgba(13, 17, 15, 1) 0%,
+    rgba(13, 17, 15, 0.4) 50%,
+    rgba(13, 17, 15, 0) 100%
+  );
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.paper-texture {
+  background-image: radial-gradient(#d3c4b1 0.5px, transparent 0.5px);
+  background-size: 20px 20px;
+}
+
+.active-tab-line {
+  height: 1px;
+  width: 100%;
+  background-color: #d3c4b1;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0e0e;
+}
+::-webkit-scrollbar-thumb {
+  background: #343534;
+}
